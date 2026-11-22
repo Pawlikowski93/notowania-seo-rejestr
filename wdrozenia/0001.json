@@ -49,5 +49,18 @@
    "sha256": "878b14b7b64503f264dab19e1d56ba31c650896434083a88a2186baa50667c23",
    "opis": "okno oceny obejmuje Google November 2026 core update (start 10.11.2026); wynik główny bez zmian"
   }
- ]
+ ],
+ "ocena": {
+  "data_oceny": "2026-11-16",
+  "data_publikacji": "2026-11-22",
+  "dane_do": "2026-11-16",
+  "metoda": "zgodna z odciskiem: tak/nie wg kryterium „błędy techniczne w crawlu → 0”; sprawdzony cały crawl z 2026-11-16",
+  "wynik": {
+   "tak_nie": "nie"
+  },
+  "uwagi": [
+   "November 2026 core update (od 10.11.2026): 6 z 28 dni okna oceny",
+   "działania wdrożenia sprawdzone i działają; 5 błędów 404 w crawlu z 16.11 pochodzi spoza tych działań"
+  ]
+ }
 }
