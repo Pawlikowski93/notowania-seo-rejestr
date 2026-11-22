@@ -56,7 +56,9 @@
   "dane_do": "2026-11-16",
   "metoda": "zgodna z odciskiem: tak/nie wg kryterium „błędy techniczne w crawlu → 0”; sprawdzony cały crawl z 2026-11-16",
   "wynik": {
-   "tak_nie": "nie"
+   "tak_nie": "nie",
+   "warunek": "0 błędów technicznych w crawlu",
+   "stan": "5 stron z błędem 404 (crawl z 16.11)"
   },
   "uwagi": [
    "November 2026 core update (od 10.11.2026): 6 z 28 dni okna oceny",
