@@ -1,0 +1,35 @@
+{
+ "numer": 15,
+ "strategia": "tresc",
+ "profil_ryzyka": "dynamiczny",
+ "typ_oceny": "wzrost",
+ "spolka": "Folk Club",
+ "start": "2026-11-26",
+ "data_oceny": "2026-12-25",
+ "horyzont_dni": 29,
+ "zakres": {
+  "strony": 2,
+  "caly_serwis": false,
+  "strony_kontroli": null
+ },
+ "punkt_wyjscia": {
+  "od": "2026-10-29",
+  "do": "2026-11-25",
+  "wyswietlenia": 61,
+  "klikniecia": 0,
+  "pozycja": 4.5,
+  "zrodlo": "strony"
+ },
+ "prognoza": {
+  "wartosc": 90.0,
+  "tekst": "+90 wyśw. / 28 dni względem rynku (2 karty płaszczy)",
+  "wzgledem_kontroli": false
+ },
+ "odcisk": {
+  "sha256": "c230198e4059b525d1fee6581fdc5344d8888ddfd8430c6c5a738901b7010a4c",
+  "algorytm": "sha256",
+  "zapisano": "2026-11-26T12:06:03+00:00",
+  "wsteczny": false,
+  "wersja_formatu": 1
+ }
+}
